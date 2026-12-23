@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block titulo %}Error{% endblock %}
+{% block contenido %}
+<div class="tarjeta centrado">
+    <h1>Error 400</h1>
+    <p class="error">Los datos enviados no son válidos.</p>
+    <a href="{{ url_for('index') }}" class="volver">Volver al menú</a>
+</div>
+{% endblock %}
